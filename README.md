@@ -1,5 +1,9 @@
 # herdr-app-mods
 
+> **Archived 2026-11-12.** The Plans panel is retired: its successor is the agent-workbench mod and its workbench
+> layout in [agent-runtime](https://github.com/FBisca/agent-runtime/tree/main/herdr), installed with
+> `install.sh install --components herdr`. Nothing here is maintained.
+
 Layouts and mods for the [Herdr app](https://herdr.dev). One folder each, laid out like
 `~/.config/herdr-app`, with a `RECIPE.md` (the brief to rebuild it) and a `preview.png`.
 
